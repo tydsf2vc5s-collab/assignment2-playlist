@@ -9,7 +9,7 @@ public class Main {
         Song lights = new Song("City Lights", aru, 185);
         Song rain = new Song("Summer Rain", aru, 210); // same artist object as City Lights
         Song road = new Song("Long Road", steppe, 242);
-        Song mine = new Song("YOUR NAME", steppe, 199); // TODO: put your own name here
+        Song mine = new Song("Let it happend", steppe, 199);
         System.out.println(lights);
         System.out.println(rain);
         System.out.println(road);
