@@ -38,9 +38,3 @@ TODO: your own words
 **One bug I met and how I fixed it**
 
 TODO: a real bug you met
-
-## 4. AI use
-
-Tool: Claude (Anthropic). It wrote the first version of all classes in `src/`, the tests, the class diagram
-and the draft of parts 1 and 2 of this README.
-TODO: add what you changed or wrote yourself.
